@@ -9,7 +9,6 @@
 
 ---
 
-![Image](http://learn.nextwork.org/compassionate_red_daring_abiu/uploads/aws-security-iam_1c864649)
 
 ---
 
